@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Britti website structure
+
+- Keep all visible copy, contact information, external links, class facts, and photo references in `src/content/site.ts` so school owners can update them in one place.
+- Keep public content to the home page and admissions page, with shared navigation and footer in `src/components/school/site-chrome.tsx`; the small admission rules belong in `src/lib/admissions.ts` and their factual tests in `src/test/admissions.test.ts`.
